@@ -1,11 +1,11 @@
 # Epitope Prediction and Structural Analysis of Candida auris Cell Wall Protein
 
 ## Project Overview
-This repository contains the data, structural models, and visualization outputs for predicting disease-related epitopes from a biologically relevant target protein in *Candida auris (Candidozyma auris)*. 
+This repository contains the data, structural models, and visualization outputs for predicting B-cell epitope candidates from a biologically relevant target protein in *Candida auris (Candidozyma auris)*. 
 
 ## Biological Target
 * **Organism:** *Candida auris (Candidozyma auris)* 
-* **Protein Target:** Hyphally-regulated cell wall protein N-terminal domain-containing protein
+* **Protein Target:** Hyphally regulated cell wall protein N-terminal domain-containing protein
 * **UniProt Accession ID:** A0A0L0NZK7
 * **Sequence Length:** 1375 amino acids (Structural and epitope analyses were performed on the processed protein region utilized for downstream modeling and visualization).
 
@@ -34,3 +34,18 @@ Below are the molecular docking conformations for the top two predicted epitope 
 
 #### Docked Epitope 2
 ![Docked Epitope 3 Conformation](results/epitope3_docked.png)
+
+## Key Skills Demonstrated
+
+- Immunoinformatics
+- Epitope prediction
+- Structural bioinformatics
+- Protein visualization using PyMOL
+- Protein-peptide docking analysis
+- Computational workflow documentation
+
+---
+
+## Author
+
+Reina Sharon S
