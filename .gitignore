@@ -1,0 +1,6 @@
+# Ignore operating system temporary files
+.DS_Store
+Thumbs.db
+
+# Ignore PyMOL auto-saved backup files if they appear
+*.pse.bak
